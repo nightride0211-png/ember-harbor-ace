@@ -31,3 +31,9 @@ ladder, victory, defeat).
 `main.ts` (Node 22) copies `game/` and `screenshots/` to `/output` and writes
 `dossier.json` with the vendored make.fun library. Locally:
 `mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts`
+
+[![make.fun · best-flight-game-20261219-1200](https://make.fun/badge/best-flight-game-20261219-1200.svg)](https://make.fun/bounty/best-flight-game-20261219-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
+[![rank](https://make.fun/badge/best-flight-game-20261219-1200/nightride0211-png/ember-harbor-ace/rank.svg)](https://make.fun/bounty/best-flight-game-20261219-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
+[![reward](https://make.fun/badge/best-flight-game-20261219-1200/nightride0211-png/ember-harbor-ace/reward.svg)](https://make.fun/bounty/best-flight-game-20261219-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
+
+Entered in [Make the best flight game](https://make.fun/bounty/best-flight-game-20261219-1200) on make.fun.
